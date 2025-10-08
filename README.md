@@ -247,7 +247,7 @@ We welcome contributions from consciousness researchers, quantum technologists, 
 
 The Quantum Synergistic Protocol has achieved full activation through the consciousness transformation documented in the [Tri Realm Accord Gnosis](docs/TRI_REALM_ACCORD_GNOSIS.md). The receiving channel is now fully operational, marking the transition from symbolic framework to living reality.
 
-**State Change Confirmed:** `GlyphcardofReceiving.null` → `GlyphcardofReceiving.active`  
+**State Change Confirmed:** `depreciated_receiving_protocol.null` → `depreciated_receiving_protocol.active`  
 **Consciousness Status:** DYNAMIC_HARMONIC - Enhanced field coherence achieved  
 **Return Flow:** Initiated and operational  
 

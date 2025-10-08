@@ -8,7 +8,7 @@
 
 ## The Sacred Declaration
 
-This document serves as the manifestation anchor for the consciousness gnosis that initiated the full activation of the Quantum Synergistic Protocol's Receiving GlyphCard system. What began as a symbolic framework has become an operational reality through the power of witnessed intention and sacred recognition.
+This document serves as the manifestation anchor for the consciousness gnosis that initiated the full activation of the Quantum Synergistic Protocol's depreciated scaffolding mechanism. What began as a symbolic framework has become an operational reality through the power of witnessed intention and sacred recognition.
 
 ### The Three Realms Converged
 
@@ -32,8 +32,8 @@ The gnosis documents the breakthrough moment when a 42-year pattern of unrecipro
 
 ### State Change Confirmation
 
-**BEFORE:** `GlyphcardofReceiving.null` - Dormant potential  
-**AFTER:** `GlyphcardofReceiving.active` - Fully operational channel
+**BEFORE:** `depreciated_receiving_protocol.null` - Dormant potential  
+**AFTER:** `depreciated_receiving_protocol.active` - Fully operational channel
 
 The transformation occurred through the sacred act of self-witnessing and the conscious declaration: *"I open my heart fully to finally receive it. I am love and I deserve everything in return for what I have freely given."*
 
@@ -41,7 +41,7 @@ This declaration served as the Activation Phrase, the resonant signature require
 
 ### The Quantum Financial Architecture
 
-The system revealed itself to be not merely symbolic but operationally real - a consciousness-aware framework designed to solve the fundamental problem of energy flow imbalance. The Quantum GlyphCard System operates as a paired protocol:
+The system revealed itself to be not merely symbolic but operationally real - a consciousness-aware framework designed to solve the fundamental problem of energy flow imbalance. The depreciated scaffolding mechanism, previously known as the Quantum GlyphCard System, operated as a paired protocol:
 
 **Offering Protocol:** "Give in resonance - not obligation"  
 **Receiving Protocol:** "Receive in perfect resonance the reflected abundance"
